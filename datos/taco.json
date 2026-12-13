@@ -6,17 +6,13 @@
   ],
   "escena": "escenas/taco.svg",
   "colores": {
-    "fondoImagen": "escenas/taco-fondo.svg",
     "fondo": [
-      "#FF5E3A",
-      "#FF2E63",
-      "#C2187A",
-      "#6A1B9A"
+      "#F79A6C",
+      "#EE7A92"
     ],
     "escena": [
-      "#FFF1C9",
-      "#FFE0EC",
-      "#E3F9D9"
+      "#FFF7EE",
+      "#FFFFFF"
     ],
     "texto": "#3A1240",
     "acento": "#FF2E63",

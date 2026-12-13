@@ -8,15 +8,12 @@
   "escena": "escenas/estrella.svg",
   "colores": {
     "fondo": [
-      "#2A1A8C",
-      "#6A2BF2",
-      "#C238D6",
-      "#FF5FA2"
+      "#5E73DA",
+      "#8A6EDC"
     ],
     "escena": [
-      "#A8ECFF",
-      "#E9D7FF",
-      "#FFD3EE"
+      "#F3F0FF",
+      "#FFFFFF"
     ],
     "texto": "#24166B",
     "acento": "#FF4FA0",
@@ -35,7 +32,6 @@
         "#22D3A6"
       ]
     ],
-    "fondoImagen": "escenas/estrella-fondo.svg",
     "letras": [
       "#C2560A",
       "#B5127A",
