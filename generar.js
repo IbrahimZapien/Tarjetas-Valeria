@@ -291,7 +291,7 @@ w = PdfWriter()
 for f in sys.argv[2:]: w.append(f)
 w.write(sys.argv[1])`, final, ...pdfs]);
   pdfs.forEach((f) => fs.unlinkSync(f));
-  console.log('Para imprimir (carta horizontal):', path.relative(RAIZ, final));
+  console.log(`Para imprimir (carta ${orientacion}):`, path.relative(RAIZ, final));
   // Juntar TODAS las tarjetas en un solo PDF (tarjetas/TODAS-LAS-TARJETAS.pdf), en orden alfabético.
   const todas = fs.readdirSync(path.join(RAIZ, 'tarjetas')).filter((f) => f.endsWith('.pdf') && !f.startsWith('TODAS')).sort()
     .map((f) => path.join(RAIZ, 'tarjetas', f));

@@ -1,0 +1,29 @@
+<!-- Escena "pizza" (interfaz limpia): una sola rebanada squishy con la forma del emoji 🍕
+     (corteza arriba, punta abajo, pepperoni y queso que escurre), con carita kawaii. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400">
+  <defs>
+    <linearGradient id="queso" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE48A"/><stop offset="1" stop-color="#FFC94A"/></linearGradient>
+    <linearGradient id="corteza" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7BE5E"/><stop offset="1" stop-color="#E39A2E"/></linearGradient>
+    <radialGradient id="pepe" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#F0603E"/><stop offset="1" stop-color="#C8302A"/></radialGradient>
+  </defs>
+  <!-- sombra -->
+  <ellipse cx="350" cy="372" rx="120" ry="12" fill="#5A2A10" opacity=".14"/>
+  <!-- rebanada: triángulo gordito con la punta abajo -->
+  <path d="M168 92 C160 80 172 66 190 66 L510 66 C528 66 540 80 532 92 L372 352 C362 368 338 368 328 352 Z" fill="url(#queso)" stroke="#E9A93C" stroke-width="8" stroke-linejoin="round"/>
+  <!-- corteza -->
+  <path d="M158 96 C150 66 176 40 210 40 L490 40 C524 40 550 66 542 96 C536 112 518 114 500 108 C440 92 260 92 200 108 C182 114 164 112 158 96 Z" fill="url(#corteza)" stroke="#D98A22" stroke-width="6" stroke-linejoin="round"/>
+  <g fill="#FFE2A8" opacity=".8"><ellipse cx="232" cy="62" rx="16" ry="6"/><ellipse cx="330" cy="56" rx="14" ry="5"/><ellipse cx="440" cy="60" rx="16" ry="6"/></g>
+  <!-- pepperoni -->
+  <g>
+    <circle cx="262" cy="140" r="30" fill="url(#pepe)"/><circle cx="440" cy="138" r="30" fill="url(#pepe)"/>
+    <circle cx="350" cy="262" r="24" fill="url(#pepe)"/>
+    <g fill="#FFFFFF" opacity=".45"><ellipse cx="252" cy="130" rx="9" ry="5"/><ellipse cx="430" cy="128" rx="9" ry="5"/><ellipse cx="342" cy="254" rx="7" ry="4"/></g>
+  </g>
+  <!-- brillo squishy -->
+  <ellipse cx="300" cy="118" rx="26" ry="9" fill="#FFFFFF" opacity=".55" transform="rotate(-6 300 118)"/>
+  <!-- carita kawaii -->
+  <ellipse cx="318" cy="186" rx="12" ry="14" fill="#2B1B5C"/><ellipse cx="382" cy="186" rx="12" ry="14" fill="#2B1B5C"/>
+  <circle cx="322" cy="180" r="5" fill="#fff"/><circle cx="386" cy="180" r="5" fill="#fff"/>
+  <ellipse cx="292" cy="210" rx="15" ry="9" fill="#FF9EB5"/><ellipse cx="408" cy="210" rx="15" ry="9" fill="#FF9EB5"/>
+  <path d="M336 206 Q343 215 350 206 Q357 215 364 206" fill="none" stroke="#2B1B5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -10,6 +10,7 @@ Tarjetas para que Valeria aprenda a reconocer letras, sílabas y palabras escrit
 | estrella | [PDF tamaño carta](tarjetas/estrella.pdf) |
 | taco | [PDF tamaño carta](tarjetas/taco.pdf) |
 | moto | [PDF tamaño carta](tarjetas/moto.pdf) |
+| pizza | [PDF tamaño carta](tarjetas/pizza.pdf) |
 
 ## Diseño base
 

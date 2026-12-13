@@ -1,0 +1,35 @@
+{
+  "palabra": "pizza",
+  "silabas": [
+    "piz",
+    "za"
+  ],
+  "escena": "escenas/pizza.svg",
+  "ingles": "pizza",
+  "colores": {
+    "fondo": [
+      "#FFB199",
+      "#FF7F7A"
+    ],
+    "escena": [
+      "#FFF8EC",
+      "#FFFFFF"
+    ],
+    "texto": "#2B1B5C",
+    "acento": "#D7262E",
+    "silabas": [
+      [
+        "#FFE1DC",
+        "#E8473B"
+      ],
+      [
+        "#DDF5DF",
+        "#3FA65A"
+      ]
+    ],
+    "letras": [
+      "#C8102E",
+      "#1E7B3C"
+    ]
+  }
+}
