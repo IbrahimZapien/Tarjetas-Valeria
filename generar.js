@@ -206,7 +206,7 @@ function frente(t, c) {
          display:flex; flex-direction:column; align-items:center; padding:34px 40px 30px; position:relative; }
   .patron { position:absolute; inset:0; z-index:0; pointer-events:none; }
   body > div { position:relative; z-index:1; }
-  .arriba { display:flex; gap:28px; width:${ANCHO}px; height:${vertical ? 300 : 390}px; flex:none; }
+  .arriba { display:flex; gap:28px; width:${ANCHO}px; height:${vertical ? 440 : 390}px; flex:none; }
   .escena { flex:1; min-width:0; height:100%; border-radius:60px; background:${degradado(c.escena, 180)}; border:6px solid rgba(255,255,255,.85); overflow:hidden; }
   .escena img { width:100%; height:100%; object-fit:contain; display:block; }
   .fichas { display:flex; gap:${gapS}px; }
@@ -251,7 +251,6 @@ function frente(t, c) {
     ${patron(c.patron, t.palabra, c.patronColores)}
     <div class="arriba">
       <div class="escena"><img src="${img(t.escena)}"></div>
-      <div class="panel ingles"><span class="etiqueta">inglés</span>${banderaEUA(vertical ? 110 : 120)}${ingles}</div>
     </div>
     <div class="medio"><div class="fichas">${columnas}</div></div>
   </body></html>`;
