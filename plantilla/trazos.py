@@ -61,11 +61,11 @@ def main():
     tmp = tempfile.mkdtemp()
     js = f"""
 const {{chromium}}=require('playwright');const fs=require('fs');
-(async()=>{{const b=await chromium.launch();const p=await b.newPage({{viewport:{{width:{100*ESC},height:{130*ESC}}}}});
+(async()=>{{const b=await chromium.launch();const p=await b.newPage({{viewport:{{width:{160*ESC},height:{130*ESC}}}}});
 const f=fs.readFileSync('{fuente}').toString('base64');
 for (const l of {json.dumps(LETRAS)}) {{
  await p.setContent(`<style>@font-face{{font-family:F;font-weight:700;src:url(data:font/woff2;base64,${{f}})}}body{{margin:0;background:#fff}}</style>
- <svg width="{100*ESC}" height="{130*ESC}" viewBox="0 0 100 130"><text x="50" y="98" text-anchor="middle" font-family="F" font-weight="700" font-size="100">${{l}}</text></svg>`);
+ <svg width="{160*ESC}" height="{130*ESC}" viewBox="-30 0 160 130"><text x="50" y="98" text-anchor="middle" font-family="F" font-weight="700" font-size="100">${{l}}</text></svg>`);
  await p.evaluate(()=>document.fonts.ready);
  await p.screenshot({{path:'{tmp}/'+encodeURIComponent(l)+'.png'}});
 }}
@@ -78,7 +78,7 @@ await b.close();}})();"""
         g = np.asarray(Image.open(os.path.join(tmp, quote(l) + '.png')).convert('L')) < 128
         sk = podar(zhang_suen(g), int(1.5 * ESC))
         pts = puntos(sk, 5.2 * ESC)
-        out[l] = [[round(x / ESC, 2), round(y / ESC, 2)] for x, y in pts]
+        out[l] = [[round(x / ESC - 30, 2), round(y / ESC, 2)] for x, y in pts]
         print(l, len(out[l]))
     json.dump(out, open(os.path.join(RAIZ, 'plantilla/trazos.json'), 'w'), ensure_ascii=False)
 

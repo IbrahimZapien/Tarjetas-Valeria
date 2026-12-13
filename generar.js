@@ -115,9 +115,12 @@ function letraTrazo(l, tam, color, pluma) {
   // Letra negra sólida (como la tarjeta aprobada) + línea punteada delgada por EN MEDIO del trazo,
   // como si se escribiera con pluma, para repasarla con el dedo. Puntos de plantilla/trazos.json.
   const pts = (TRAZOS[l] || []).map(([x, y]) => `<circle cx="${x}" cy="${y}" r="1.7"/>`).join('');
-  return `<svg class="trazo" viewBox="0 0 100 130" style="height:${Math.round(tam * 1.55)}px">
+  // Letras anchas (m, w) se dibujan más chicas para que quepan en su ficha.
+  const k = { m: .7, w: .74 }[l] || 1;
+  return `<svg class="trazo" viewBox="0 0 100 130" style="height:${Math.round(tam * 1.55)}px;overflow:visible">
+    <g transform="translate(50 64) scale(${k}) translate(-50 -64)">
     <text x="50" y="98" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="100" fill="${color}">${esc(l)}</text>
-    <g fill="${pluma}">${pts}</g>
+    <g fill="${pluma}">${pts}</g></g>
   </svg>`;
 }
 // Dígrafos que en español suenan como una sola letra: llevan "movimiento" entre sus dos stickers.

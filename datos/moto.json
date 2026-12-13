@@ -1,0 +1,14 @@
+{
+  "palabra": "moto",
+  "silabas": ["mo", "to"],
+  "escena": "escenas/moto.svg",
+  "ingles": "motorcycle",
+  "colores": {
+    "fondo": ["#6C8FE8", "#7E78E6"],
+    "escena": ["#F2F7FF", "#FFFFFF"],
+    "texto": "#2B1B5C",
+    "acento": "#E02F3E",
+    "silabas": [["#FFE3E3", "#FF6B6B"], ["#E0EBFF", "#4F7FE8"]],
+    "letras": ["#C8102E", "#1D4FC4"]
+  }
+}
