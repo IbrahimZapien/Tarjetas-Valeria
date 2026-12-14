@@ -1,7 +1,9 @@
-<!-- Escena "luna" (interfaz limpia): una sola luna creciente squishy con la forma del emoji 🌙,
+<!-- Escena "luna" (interfaz limpia): una luna creciente squishy con la forma del emoji 🌙,
      gordita y brillante, con carita kawaii en la parte ancha. -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 0 700 400">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="90 0 640 400">
   <defs>
+    <radialGradient id="halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".35"/><stop offset=".55" stop-color="#FFE27A" stop-opacity=".12"/><stop offset="1" stop-color="#FFE27A" stop-opacity="0"/></radialGradient>
+    <linearGradient id="nube" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E4E0FA"/><stop offset="1" stop-color="#ACA4E0"/></linearGradient>
     <radialGradient id="gel" cx=".62" cy=".62" r=".75"><stop offset="0" stop-color="#FFF3B0"/><stop offset=".55" stop-color="#FFD84D"/><stop offset="1" stop-color="#F5B71C"/></radialGradient>
     <mask id="creciente">
       <circle cx="350" cy="196" r="170" fill="#fff"/>
@@ -9,8 +11,14 @@
     </mask>
     <filter id="suave" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2"/></filter>
   </defs>
+  <circle cx="420" cy="230" r="220" fill="url(#halo)"/>
+  <!-- nube de atrás (derecha) -->
+  <g transform="translate(600 118) scale(0.9)" opacity="0.95">
+    <path d="M-90 30 C-118 30 -122 -6 -96 -12 C-98 -44 -58 -56 -40 -34 C-30 -70 30 -72 42 -32 C64 -50 100 -36 94 -6 C120 -2 118 30 92 30 Z" fill="url(#nube)" stroke="#C9C2F2" stroke-width="4" stroke-linejoin="round"/>
+    <ellipse cx="-12" cy="-40" rx="26" ry="8" fill="#FFFFFF" opacity=".55"/>
+  </g>
   <!-- sombra -->
-  <ellipse cx="400" cy="374" rx="120" ry="10" fill="#2B1B5C" opacity=".12"/>
+  
   <g transform="translate(350 196) scale(1) translate(-350 -196)" mask="url(#creciente)">
     <circle cx="350" cy="196" r="170" fill="url(#gel)"/>
     <!-- orilla más dorada -->
@@ -27,4 +35,9 @@
   <circle cx="400" cy="244" r="5" fill="#fff"/><circle cx="456" cy="220" r="5" fill="#fff"/>
   <ellipse cx="380" cy="282" rx="15" ry="9" fill="#FF9EB5" transform="rotate(-20 380 282)"/><ellipse cx="482" cy="244" rx="15" ry="9" fill="#FF9EB5" transform="rotate(-20 482 244)"/>
   <path d="M414 268 Q424 274 428 262 Q436 268 440 256" fill="none" stroke="#2B1B5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- nube de enfrente (abajo a la izquierda, tapa un poco la punta de la luna) -->
+  <g transform="translate(220 318) scale(1.05)" opacity="1">
+    <path d="M-90 30 C-118 30 -122 -6 -96 -12 C-98 -44 -58 -56 -40 -34 C-30 -70 30 -72 42 -32 C64 -50 100 -36 94 -6 C120 -2 118 30 92 30 Z" fill="url(#nube)" stroke="#C9C2F2" stroke-width="4" stroke-linejoin="round"/>
+    <ellipse cx="-12" cy="-40" rx="26" ry="8" fill="#FFFFFF" opacity=".55"/>
+  </g>
 </svg>
