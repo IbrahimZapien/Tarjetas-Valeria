@@ -1,0 +1,14 @@
+{
+  "palabra": "luna",
+  "silabas": ["lu", "na"],
+  "escena": "escenas/luna.svg",
+  "ingles": "moon",
+  "colores": {
+    "fondo": ["#4B4FC4", "#8A6CD8"],
+    "escena": ["#EEF0FF", "#FFFFFF"],
+    "texto": "#2B1B5C",
+    "acento": "#F5B71C",
+    "silabas": [["#FFF4C2", "#F5B71C"], ["#E6E2FF", "#7B68E0"]],
+    "letras": ["#C9790A", "#4A36B8"]
+  }
+}

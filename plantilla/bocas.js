@@ -103,7 +103,9 @@ function boca(nombre) {
 // Fotos reales de la boca (bocas/<letra>.jpg, recortadas de la guía del alfabeto fónico del usuario).
 // Se elige la foto por SONIDO, no por letra escrita: v→b, ll→y, c→k o s, z/x→s, rr→r.
 // Sonidos sin foto (ch, muda) usan el dibujo.
-const FOTO_DE_SONIDO = { a: 'a', e: 'e', i: 'i', o: 'o', u: 'u', s: 's', t: 't', d: 'd', n: 'n', l: 'l', r: 'r', rr: 'r',
+// n → foto de la d: la foto 'n' de la guía tiene los labios cerrados, pero en español la n se dice con la boca
+// abierta y la punta de la lengua arriba (pedido del usuario: no usar descripciones de la guía que no son del español).
+const FOTO_DE_SONIDO = { a: 'a', e: 'e', i: 'i', o: 'o', u: 'u', s: 's', t: 't', d: 'd', n: 'd', l: 'l', r: 'r', rr: 'r',
   ll: 'y', ñ: 'ñ', m: 'm', b: 'b', p: 'p', f: 'f', k: 'k', g: 'g', j: 'j' };
 
 module.exports = { sonido, boca, VISEMAS, FOTO_DE_SONIDO };

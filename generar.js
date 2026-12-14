@@ -146,13 +146,14 @@ function banderaEUA(ancho) {
 function frente(t, c) {
   const { ancho, gapL, gapS } = medidas(t.silabas);
   // Lo escrito es lo principal: fichas grandes; mano y boca más chicas, solo de apoyo.
-  const fichaH = W < H ? Math.min(460, Math.round(ancho * 1.85)) : Math.min(330, Math.round(ancho * 1.8));
-  const fuente = Math.min(Math.round(ancho * 1.25), Math.round(fichaH * .78));
+  // Pedido del usuario (14/12/2026): bocas 10% más grandes y letras 5% más grandes.
+  const fichaH = Math.round(1.05 * (W < H ? Math.min(460, Math.round(ancho * 1.85)) : Math.min(330, Math.round(ancho * 1.8))));
+  const fuente = Math.round(1.05 * Math.min(Math.round(ancho * 1.25), Math.round(fichaH / 1.05 * .78)));
   const mano = Math.min(W < H ? 180 : 140, Math.round(ancho * .8));
   const paso = ancho + gapL; // distancia entre centros de dos letras seguidas
   const todas = [...t.palabra];
   let g = 0; // índice de la letra en la palabra completa
-  const altoBoca = Math.min(W < H ? 190 : 140, Math.round(ancho * .76));
+  const altoBoca = Math.round(1.1 * Math.min(W < H ? 190 : 140, Math.round(ancho * .76)));
   const columnas = t.silabas.map((s, i) => {
     const color = silFondo(c, i), fuerte = silFuerte(c, i);
     const ls = [...s];

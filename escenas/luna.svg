@@ -1,0 +1,30 @@
+<!-- Escena "luna" (interfaz limpia): una sola luna creciente squishy con la forma del emoji 🌙,
+     gordita y brillante, con carita kawaii en la parte ancha. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 0 700 400">
+  <defs>
+    <radialGradient id="gel" cx=".62" cy=".62" r=".75"><stop offset="0" stop-color="#FFF3B0"/><stop offset=".55" stop-color="#FFD84D"/><stop offset="1" stop-color="#F5B71C"/></radialGradient>
+    <mask id="creciente">
+      <circle cx="350" cy="196" r="170" fill="#fff"/>
+      <circle cx="262" cy="118" r="152" fill="#000"/>
+    </mask>
+    <filter id="suave" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2"/></filter>
+  </defs>
+  <!-- sombra -->
+  <ellipse cx="400" cy="374" rx="120" ry="10" fill="#2B1B5C" opacity=".12"/>
+  <g transform="translate(350 196) scale(1) translate(-350 -196)" mask="url(#creciente)">
+    <circle cx="350" cy="196" r="170" fill="url(#gel)"/>
+    <!-- orilla más dorada -->
+    <circle cx="350" cy="196" r="170" fill="none" stroke="#F2A81E" stroke-width="16" opacity=".55"/>
+    <!-- cráteres suaves -->
+    <circle cx="470" cy="150" r="13" fill="#F5C23A" opacity=".7"/>
+    <circle cx="440" cy="300" r="10" fill="#F5C23A" opacity=".7"/>
+    <!-- brillos squishy -->
+    <ellipse cx="482" cy="104" rx="26" ry="9" fill="#fff" opacity=".7" transform="rotate(40 482 104)"/>
+    <circle cx="500" cy="136" r="6" fill="#fff" opacity=".85"/>
+  </g>
+  <!-- carita kawaii en la parte ancha -->
+  <ellipse cx="396" cy="250" rx="12" ry="14" fill="#2B1B5C"/><ellipse cx="452" cy="226" rx="12" ry="14" fill="#2B1B5C"/>
+  <circle cx="400" cy="244" r="5" fill="#fff"/><circle cx="456" cy="220" r="5" fill="#fff"/>
+  <ellipse cx="380" cy="282" rx="15" ry="9" fill="#FF9EB5" transform="rotate(-20 380 282)"/><ellipse cx="482" cy="244" rx="15" ry="9" fill="#FF9EB5" transform="rotate(-20 482 244)"/>
+  <path d="M414 268 Q424 274 428 262 Q436 268 440 256" fill="none" stroke="#2B1B5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
