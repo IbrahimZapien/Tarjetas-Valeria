@@ -7,17 +7,17 @@ Tarjetas para que Valeria aprenda a reconocer letras, sílabas y palabras escrit
 
 | Palabra | Tarjeta |
 |---|---|
-| estrella | [PDF tamaño carta](tarjetas/estrella.pdf) |
-| taco | [PDF tamaño carta](tarjetas/taco.pdf) |
-| moto | [PDF tamaño carta](tarjetas/moto.pdf) |
-| pizza | [PDF tamaño carta](tarjetas/pizza.pdf) |
-| luna | [PDF tamaño carta](tarjetas/luna.pdf) |
+| estrella | [PDF A4](tarjetas/estrella.pdf) |
+| taco | [PDF A4](tarjetas/taco.pdf) |
+| moto | [PDF A4](tarjetas/moto.pdf) |
+| pizza | [PDF A4](tarjetas/pizza.pdf) |
+| luna | [PDF A4](tarjetas/luna.pdf) |
 
 ## Diseño base
 
 ![Diseño base](plantilla/base/diseno-base.png)
 
-La tarjeta de "estrella" es el diseño base aprobado (commit `41fe6a8`). Todas las tarjetas nuevas siguen este formato: una hoja tamaño carta con escena, mano LSM, boca y letra por columna, arcos por sílaba.
+La tarjeta de "estrella" es el diseño base aprobado (commit `41fe6a8`). Todas las tarjetas nuevas siguen este formato: una hoja A4 con escena, mano LSM, boca y letra por columna, arcos por sílaba.
 
 ## Pedir una tarjeta nueva
 
@@ -25,5 +25,5 @@ Abre una sesión de Claude Code con este repositorio y escribe, por ejemplo:
 
 > Hazme la tarjeta de **ramen**.
 
-Claude sigue las reglas de `CLAUDE.md`. Resultado: `tarjetas/<palabra>.pdf`, listo para imprimir en tamaño carta. Para generar una tarjeta a mano: `node generar.js tarjetas/<palabra>.json`
+Claude sigue las reglas de `CLAUDE.md`. Resultado: `tarjetas/<palabra>.pdf`, listo para imprimir en A4. Para generar una tarjeta a mano: `node generar.js tarjetas/<palabra>.json`
 (necesita Node y Playwright).

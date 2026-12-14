@@ -29,9 +29,9 @@ Este repositorio guarda tarjetas para que Valeria aprenda el **código escrito**
 
 La tarjeta de **estrella** es el **diseño base oficial**: todas las tarjetas nuevas se hacen igual. Referencia visual en `plantilla/base/diseno-base.png` (y `.pdf`), JSON de ejemplo en `plantilla/base/ejemplo.json`. En git corresponde al commit `41fe6a8`. **No cambies la estructura** (orden de los elementos, tamaños, estilo) a menos que el usuario lo pida; para cada palabra nueva solo cambian: la escena, el fondo ilustrado, los colores, las sílabas y la seña.
 
-## Diseño actual: una hoja tamaño CARTA por palabra (vertical u horizontal según la palabra)
+## Diseño actual: una hoja A4 por palabra (vertical u horizontal según la palabra)
 
-`node generar.js datos/<palabra>.json` crea **`tarjetas/<palabra>.pdf`** (una página **tamaño carta**, lista para imprimir) y la vista previa `datos/vistas/<palabra>.png` (150 ppp). **Orientación por palabra**: hasta 5 letras → vertical (1275 × 1650); 6 o más → horizontal (1650 × 1275). Se puede forzar con `"orientacion": "vertical"|"horizontal"` en el JSON; elige la que aproveche mejor la hoja.. Usa bien la hoja: márgenes chicos (≈7 mm) y elementos grandes.
+`node generar.js datos/<palabra>.json` crea **`tarjetas/<palabra>.pdf`** (una página **A4**, 210 × 297 mm, lista para imprimir: **la impresora del usuario usa hojas A4**; en tamaño carta quedaba una franja blanca abajo) y la vista previa `datos/vistas/<palabra>.png` (150 ppp). **Orientación por palabra**: hasta 5 letras → vertical (1240 × 1754); 6 o más → horizontal (1754 × 1240). Se puede forzar con `"orientacion": "vertical"|"horizontal"` en el JSON; elige la que aproveche mejor la hoja.. Usa bien la hoja: márgenes chicos (≈7 mm) y elementos grandes.
 
 - **La hoja (enfoque en el CÓDIGO ESCRITO, pedido del usuario):** arriba, la **escena** sola a todo lo ancho (más alta en vertical). **Sin panel de inglés** (el usuario lo quitó el 13/12/2026; el campo `"ingles"` del JSON se conserva pero no se muestra) **y sin foto de la seña** (las manos LSM de cada letra se quedan). Abajo, a todo lo ancho, el bloque de letras: en cada columna **mano LSM** (chica, apoyo) → **boca** (recuadro GRANDE, casi del alto de media ficha; +10% desde el 14/12/2026) → **letra sólida en ficha GRANDE** (+5% desde el 14/12/2026), de un **color que juegue con la palabra** (no necesariamente negro) con una **línea punteada delgada de otro color (blanca) por EN MEDIO del trazo**, como si se escribiera con pluma, para repasarla con el dedo. Los puntos salen de `plantilla/trazos.json` (esqueleto de cada letra de Fredoka, calculado con `python3 plantilla/trazos.py`; color en `colores.pluma`) → arco en "U" por sílaba. **No hay renglón "escribe" aparte** (el usuario lo quitó).
 - La escena va a todo lo ancho (~4 : 1 en horizontal, ~2.8 : 1 en vertical); el dibujo se centra con `contain`: deja el `viewBox` con un poco de aire para que nada quede cortado en las orillas.
@@ -79,7 +79,7 @@ La tarjeta de **estrella** es el **diseño base oficial**: todas las tarjetas nu
 8. **Sin paneles extra:** ni seña ni inglés (el usuario los quitó). No los vuelvas a poner a menos que lo pida.
 
 9. **Nada de personajes con derechos de autor** (Pepa Pig, Roblox, logos de TikTok, etc.). Usa solo su *estilo*: personajes redondos y simpáticos, colores alegres, bloques o elementos de juego.
-10. Caras siempre sonrientes y amables, y ojos con brillo. Nada que asuste o sea agresivo. Tamaño: hoja carta (vertical u horizontal según la palabra).
+10. Caras siempre sonrientes y amables, y ojos con brillo. Nada que asuste o sea agresivo. Tamaño: hoja A4 (vertical u horizontal según la palabra).
 
 ## Estructura
 

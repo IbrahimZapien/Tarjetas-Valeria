@@ -15,12 +15,12 @@ const { execFileSync } = require('child_process');
 const { sonido, boca, FOTO_DE_SONIDO } = require('./plantilla/bocas.js');
 
 const RAIZ = __dirname;
-// Hoja tamaño CARTA a 150 ppp. La orientación se elige por palabra (campo "orientacion" del JSON,
+// Hoja tamaño A4 a 150 ppp (la impresora del usuario usa A4; en carta quedaba una franja blanca abajo). La orientación se elige por palabra (campo "orientacion" del JSON,
 // o automática: palabras de hasta 5 letras en vertical, más largas en horizontal).
-let W = 1650, H = 1275, ANCHO = 1570;
+let W = 1754, H = 1240, ANCHO = 1674;
 function orientar(t) {
   const o = t.orientacion || ([...t.palabra].length <= 5 ? 'vertical' : 'horizontal');
-  if (o === 'vertical') { W = 1275; H = 1650; } else { W = 1650; H = 1275; }
+  if (o === 'vertical') { W = 1240; H = 1754; } else { W = 1754; H = 1240; }
   ANCHO = W - 80;
   return o;
 }
@@ -287,7 +287,7 @@ function arcosMini(n) {
     console.log('Creada:', path.relative(RAIZ, salida));
     // página A4 (210 x 297 mm) con la imagen a escala exacta
     const pdf = path.join(RAIZ, 'datos', 'vistas', `${nombre}-tmp.pdf`);
-    await page.pdf({ path: pdf, width: W > H ? '279.4mm' : '215.9mm', height: W > H ? '215.9mm' : '279.4mm', printBackground: true, scale: (W > H ? 1056 : 816) / W,
+    await page.pdf({ path: pdf, width: W > H ? '297mm' : '210mm', height: W > H ? '210mm' : '297mm', printBackground: true, scale: (W > H ? 1122.5 : 793.7) / W,
                      margin: { top: 0, right: 0, bottom: 0, left: 0 }, pageRanges: '1' });
     pdfs.push(pdf);
   }
