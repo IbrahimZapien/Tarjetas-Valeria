@@ -1,14 +1,41 @@
 {
   "palabra": "paloma",
-  "silabas": ["pa", "lo", "ma"],
+  "silabas": [
+    "pa",
+    "lo",
+    "ma"
+  ],
   "escena": "escenas/paloma.svg",
   "ingles": "dove",
   "colores": {
-    "fondo": ["#8FC8F2", "#A99BE6"],
-    "escena": ["#EEF6FF", "#FFFFFF"],
+    "fondo": [
+      "#9AA3C8",
+      "#7FC7B2"
+    ],
+    "escena": [
+      "#F1F2F8",
+      "#FFFFFF"
+    ],
     "texto": "#2B1B5C",
     "acento": "#6C5BD4",
-    "silabas": [["#DDEEFF", "#4F8FE0"], ["#EAE4FF", "#7B68E0"], ["#E2F3EC", "#3FA67A"]],
-    "letras": ["#1D5FC4", "#5A3FC0", "#1E7B5A"]
+    "silabas": [
+      [
+        "#E6E8F2",
+        "#7E8499"
+      ],
+      [
+        "#EDE2FB",
+        "#8A4FC8"
+      ],
+      [
+        "#DDF5EC",
+        "#2E9C80"
+      ]
+    ],
+    "letras": [
+      "#4A4F63",
+      "#6A2FB0",
+      "#1E7B65"
+    ]
   }
 }

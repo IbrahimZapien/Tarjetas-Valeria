@@ -1,29 +1,41 @@
-<!-- Escena "paloma" (interfaz limpia): una palomita squishy gris lila volando (forma del emoji 🕊️),
-     alas arriba, ramita de olivo en el pico y carita kawaii. -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 10 620 380">
+<!-- Escena "paloma" (interfaz limpia): una paloma gris de ciudad, squishy y kawaii, con el cuello
+     TORNASOL (verde y morado brillante), alas con dos franjas oscuras, patitas rosas. Distinta de la gallina blanca. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="80 20 600 370">
   <defs>
-    <radialGradient id="plumaP" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".65" stop-color="#E9E6F5"/><stop offset="1" stop-color="#C8C2E0"/></radialGradient>
+    <radialGradient id="grisP" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#C9CCD8"/><stop offset=".7" stop-color="#9EA3B6"/><stop offset="1" stop-color="#7E8499"/></radialGradient>
+    <linearGradient id="ala" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A9AEC0"/><stop offset="1" stop-color="#8A90A6"/></linearGradient>
+    <linearGradient id="tornasol" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7A4FC4"/><stop offset=".35" stop-color="#3FB58A"/><stop offset=".65" stop-color="#2E9C9E"/><stop offset="1" stop-color="#9B5BD0"/>
+    </linearGradient>
   </defs>
-  <ellipse cx="380" cy="372" rx="120" ry="9" fill="#2B1B5C" opacity=".1"/>
-  <!-- ala de atrás -->
-  <path d="M370 190 C360 120 400 60 470 40 C468 90 452 150 420 196 Z" fill="#D2CCE8" stroke="#BDB5DA" stroke-width="5" stroke-linejoin="round"/>
-  <!-- cola -->
-  <path d="M500 250 C540 250 586 268 600 300 C570 306 540 300 512 290 C530 310 532 330 520 344 C496 320 480 300 478 280 Z" fill="url(#plumaP)" stroke="#BDB5DA" stroke-width="5" stroke-linejoin="round"/>
-  <!-- cuerpo -->
-  <path d="M232 214 C232 170 270 150 304 160 C340 170 360 204 400 214 C450 226 506 236 516 270 C524 304 470 328 400 326 C320 324 260 300 240 268 C230 252 230 232 232 214 Z" fill="url(#plumaP)" stroke="#BDB5DA" stroke-width="5" stroke-linejoin="round"/>
-  <!-- ala de enfrente -->
-  <path d="M360 220 C340 150 380 80 470 60 C500 54 522 70 510 92 C540 96 548 122 522 132 C540 144 536 170 508 172 C514 196 488 212 460 204 C430 236 380 246 360 220 Z" fill="#F4F2FA" stroke="#BDB5DA" stroke-width="5" stroke-linejoin="round"/>
-  <g stroke="#CFC8E4" stroke-width="5" stroke-linecap="round" fill="none"><path d="M470 100 C440 120 420 150 410 190"/><path d="M500 130 C470 150 448 172 436 204"/></g>
-  <!-- ramita de olivo -->
-  <path d="M210 214 C190 200 176 186 162 168" fill="none" stroke="#6E8F2E" stroke-width="5" stroke-linecap="round"/>
-  <g fill="#8DB43E"><ellipse cx="184" cy="184" rx="14" ry="6" transform="rotate(-50 184 184)"/><ellipse cx="170" cy="200" rx="14" ry="6" transform="rotate(20 170 200)"/><ellipse cx="160" cy="160" rx="13" ry="6" transform="rotate(-70 160 160)"/></g>
+  <rect x="200" y="356" width="400" height="12" rx="6" fill="#D6D9E6"/>
+  <ellipse cx="400" cy="356" rx="140" ry="10" fill="#2B1B5C" opacity=".12"/>
+  <!-- patitas -->
+  <g stroke="#F08AA0" stroke-width="9" stroke-linecap="round" fill="none">
+    <path d="M370 320 L366 354 M366 354 L350 358 M366 354 L380 360"/>
+    <path d="M420 320 L424 354 M424 354 L408 358 M424 354 L438 360"/>
+  </g>
+  <!-- cola (punta oscura) -->
+  <path d="M520 250 C560 246 610 260 628 284 C600 294 566 292 530 282 Z" fill="#8A90A6" stroke="#6F7590" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M596 270 C612 274 622 280 628 284 C614 290 600 292 586 291 Z" fill="#4A4F63"/>
+  <!-- cuerpo gordito -->
+  <path d="M276 200 C276 150 310 128 340 140 C370 152 384 186 420 192 C480 200 540 222 540 266 C540 310 480 334 404 334 C330 334 278 312 266 270 C260 248 268 222 276 200 Z" fill="url(#grisP)" stroke="#6F7590" stroke-width="5" stroke-linejoin="round"/>
+  <!-- cuello tornasol -->
+  <path d="M292 168 C306 210 330 236 370 248 C400 256 420 246 424 226 C396 222 372 206 352 176 C336 152 300 146 292 168 Z" fill="url(#tornasol)" opacity=".92"/>
+  <path d="M310 190 C326 214 350 230 380 236" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".45"/>
+  <!-- ala con dos franjas oscuras -->
+  <path d="M396 222 C440 206 502 216 526 252 C512 290 456 302 412 288 C392 280 382 240 396 222 Z" fill="url(#ala)" stroke="#6F7590" stroke-width="5" stroke-linejoin="round"/>
+  <g stroke="#3F4357" stroke-width="9" stroke-linecap="round" fill="none"><path d="M432 244 C458 240 482 248 498 262"/><path d="M426 264 C452 262 474 270 488 282"/></g>
+  <!-- cabeza -->
+  <circle cx="300" cy="160" r="46" fill="url(#grisP)" stroke="#6F7590" stroke-width="5"/>
+  <path d="M268 190 C284 206 314 208 334 196" fill="none" stroke="url(#tornasol)" stroke-width="10" stroke-linecap="round"/>
   <!-- pico -->
-  <path d="M236 206 L204 218 L238 228 Z" fill="#FFC531" stroke="#E8A21A" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M258 160 L230 170 L258 178 Z" fill="#4A4F63" stroke="#3F4357" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="260" cy="158" rx="7" ry="5" fill="#F1F1F6"/>
   <!-- brillo -->
-  <ellipse cx="284" cy="182" rx="20" ry="8" fill="#FFFFFF" transform="rotate(-20 284 182)"/>
-  <!-- carita kawaii -->
-  <ellipse cx="270" cy="210" rx="10" ry="12" fill="#2B1B5C"/><circle cx="273" cy="205" r="4" fill="#fff"/>
-  <ellipse cx="312" cy="206" rx="10" ry="12" fill="#2B1B5C"/><circle cx="315" cy="201" r="4" fill="#fff"/>
-  <ellipse cx="270" cy="236" rx="12" ry="7" fill="#FF9EB5"/><ellipse cx="330" cy="230" rx="12" ry="7" fill="#FF9EB5"/>
-  <path d="M286 228 Q292 234 298 228" fill="none" stroke="#2B1B5C" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="300" cy="130" rx="16" ry="6" fill="#FFFFFF" opacity=".7" transform="rotate(-15 300 130)"/>
+  <!-- carita kawaii (anillo naranja del ojo de la paloma) -->
+  <circle cx="290" cy="156" r="13" fill="#F5A04A"/><ellipse cx="290" cy="156" rx="9" ry="10" fill="#2B1B5C"/><circle cx="293" cy="152" r="3.5" fill="#fff"/>
+  <circle cx="326" cy="154" r="13" fill="#F5A04A"/><ellipse cx="326" cy="154" rx="9" ry="10" fill="#2B1B5C"/><circle cx="329" cy="150" r="3.5" fill="#fff"/>
+  <ellipse cx="282" cy="180" rx="10" ry="6" fill="#FF9EB5"/><ellipse cx="338" cy="176" rx="10" ry="6" fill="#FF9EB5"/>
 </svg>
