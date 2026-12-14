@@ -1,0 +1,14 @@
+{
+  "palabra": "paloma",
+  "silabas": ["pa", "lo", "ma"],
+  "escena": "escenas/paloma.svg",
+  "ingles": "dove",
+  "colores": {
+    "fondo": ["#8FC8F2", "#A99BE6"],
+    "escena": ["#EEF6FF", "#FFFFFF"],
+    "texto": "#2B1B5C",
+    "acento": "#6C5BD4",
+    "silabas": [["#DDEEFF", "#4F8FE0"], ["#EAE4FF", "#7B68E0"], ["#E2F3EC", "#3FA67A"]],
+    "letras": ["#1D5FC4", "#5A3FC0", "#1E7B5A"]
+  }
+}

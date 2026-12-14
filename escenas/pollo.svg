@@ -1,0 +1,33 @@
+<!-- Escena "pollo" (interfaz limpia): una gallinita squishy blanca y redonda (forma del emoji 🐔),
+     cresta roja, pico amarillo, patitas y carita kawaii, sobre un piso simple. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 0 620 400">
+  <defs>
+    <radialGradient id="pluma" cx=".42" cy=".35" r=".75"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".7" stop-color="#F3F1F7"/><stop offset="1" stop-color="#D9D4E6"/></radialGradient>
+  </defs>
+  <rect x="160" y="360" width="400" height="12" rx="6" fill="#F3D9A8"/>
+  <ellipse cx="360" cy="360" rx="130" ry="10" fill="#5A3A10" opacity=".14"/>
+  <!-- patitas -->
+  <g stroke="#F2A81E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M330 320 L326 356 M326 356 L308 362 M326 356 L330 366 M326 356 L344 362"/>
+    <path d="M392 320 L396 356 M396 356 L378 362 M396 356 L400 366 M396 356 L414 362"/>
+  </g>
+  <!-- cola -->
+  <path d="M488 190 C520 150 548 160 540 196 C560 196 562 230 530 238 C520 220 500 210 488 190 Z" fill="url(#pluma)" stroke="#CFC8E0" stroke-width="5" stroke-linejoin="round"/>
+  <!-- cuerpo gordito -->
+  <path d="M250 150 C250 96 300 72 340 80 C390 88 420 130 430 160 C470 160 520 190 512 250 C504 312 440 336 366 336 C292 336 232 308 226 250 C222 210 236 180 250 150 Z" fill="url(#pluma)" stroke="#CFC8E0" stroke-width="5" stroke-linejoin="round"/>
+  <!-- cresta -->
+  <g fill="#F2555A" stroke="#D93C44" stroke-width="4" stroke-linejoin="round">
+    <circle cx="290" cy="80" r="20"/><circle cx="318" cy="66" r="22"/><circle cx="348" cy="76" r="19"/>
+  </g>
+  <!-- ala -->
+  <path d="M380 232 C410 214 456 222 470 248 C452 278 412 282 386 266 C376 258 372 240 380 232 Z" fill="#ECE8F4" stroke="#CFC8E0" stroke-width="4" stroke-linejoin="round"/>
+  <!-- pico y barbilla -->
+  <path d="M244 160 L204 176 L244 190 Z" fill="#FFC531" stroke="#E8A21A" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M248 192 C236 196 234 224 250 226 C262 226 262 204 256 194 Z" fill="#F2555A"/>
+  <!-- brillo squishy -->
+  <ellipse cx="300" cy="112" rx="24" ry="9" fill="#FFFFFF" transform="rotate(-25 300 112)"/>
+  <!-- carita kawaii -->
+  <ellipse cx="286" cy="152" rx="11" ry="13" fill="#2B1B5C"/><circle cx="290" cy="147" r="4.5" fill="#fff"/>
+  <ellipse cx="336" cy="150" rx="11" ry="13" fill="#2B1B5C"/><circle cx="340" cy="145" r="4.5" fill="#fff"/>
+  <ellipse cx="282" cy="186" rx="14" ry="8" fill="#FF9EB5"/><ellipse cx="358" cy="182" rx="14" ry="8" fill="#FF9EB5"/>
+</svg>

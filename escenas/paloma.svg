@@ -1,0 +1,29 @@
+<!-- Escena "paloma" (interfaz limpia): una palomita squishy gris lila volando (forma del emoji 🕊️),
+     alas arriba, ramita de olivo en el pico y carita kawaii. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 10 620 380">
+  <defs>
+    <radialGradient id="plumaP" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".65" stop-color="#E9E6F5"/><stop offset="1" stop-color="#C8C2E0"/></radialGradient>
+  </defs>
+  <ellipse cx="380" cy="372" rx="120" ry="9" fill="#2B1B5C" opacity=".1"/>
+  <!-- ala de atrás -->
+  <path d="M370 190 C360 120 400 60 470 40 C468 90 452 150 420 196 Z" fill="#D2CCE8" stroke="#BDB5DA" stroke-width="5" stroke-linejoin="round"/>
+  <!-- cola -->
+  <path d="M500 250 C540 250 586 268 600 300 C570 306 540 300 512 290 C530 310 532 330 520 344 C496 320 480 300 478 280 Z" fill="url(#plumaP)" stroke="#BDB5DA" stroke-width="5" stroke-linejoin="round"/>
+  <!-- cuerpo -->
+  <path d="M232 214 C232 170 270 150 304 160 C340 170 360 204 400 214 C450 226 506 236 516 270 C524 304 470 328 400 326 C320 324 260 300 240 268 C230 252 230 232 232 214 Z" fill="url(#plumaP)" stroke="#BDB5DA" stroke-width="5" stroke-linejoin="round"/>
+  <!-- ala de enfrente -->
+  <path d="M360 220 C340 150 380 80 470 60 C500 54 522 70 510 92 C540 96 548 122 522 132 C540 144 536 170 508 172 C514 196 488 212 460 204 C430 236 380 246 360 220 Z" fill="#F4F2FA" stroke="#BDB5DA" stroke-width="5" stroke-linejoin="round"/>
+  <g stroke="#CFC8E4" stroke-width="5" stroke-linecap="round" fill="none"><path d="M470 100 C440 120 420 150 410 190"/><path d="M500 130 C470 150 448 172 436 204"/></g>
+  <!-- ramita de olivo -->
+  <path d="M210 214 C190 200 176 186 162 168" fill="none" stroke="#6E8F2E" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#8DB43E"><ellipse cx="184" cy="184" rx="14" ry="6" transform="rotate(-50 184 184)"/><ellipse cx="170" cy="200" rx="14" ry="6" transform="rotate(20 170 200)"/><ellipse cx="160" cy="160" rx="13" ry="6" transform="rotate(-70 160 160)"/></g>
+  <!-- pico -->
+  <path d="M236 206 L204 218 L238 228 Z" fill="#FFC531" stroke="#E8A21A" stroke-width="4" stroke-linejoin="round"/>
+  <!-- brillo -->
+  <ellipse cx="284" cy="182" rx="20" ry="8" fill="#FFFFFF" transform="rotate(-20 284 182)"/>
+  <!-- carita kawaii -->
+  <ellipse cx="270" cy="210" rx="10" ry="12" fill="#2B1B5C"/><circle cx="273" cy="205" r="4" fill="#fff"/>
+  <ellipse cx="312" cy="206" rx="10" ry="12" fill="#2B1B5C"/><circle cx="315" cy="201" r="4" fill="#fff"/>
+  <ellipse cx="270" cy="236" rx="12" ry="7" fill="#FF9EB5"/><ellipse cx="330" cy="230" rx="12" ry="7" fill="#FF9EB5"/>
+  <path d="M286 228 Q292 234 298 228" fill="none" stroke="#2B1B5C" stroke-width="4" stroke-linecap="round"/>
+</svg>

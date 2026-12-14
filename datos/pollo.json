@@ -1,0 +1,14 @@
+{
+  "palabra": "pollo",
+  "silabas": ["po", "llo"],
+  "escena": "escenas/pollo.svg",
+  "ingles": "chicken",
+  "colores": {
+    "fondo": ["#FFC85A", "#FF8A6B"],
+    "escena": ["#FFF8E6", "#FFFFFF"],
+    "texto": "#2B1B5C",
+    "acento": "#E8473B",
+    "silabas": [["#FFF1C2", "#F2A81E"], ["#FFE0DC", "#E8473B"]],
+    "letras": ["#B86A00", "#C8102E"]
+  }
+}

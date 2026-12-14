@@ -12,6 +12,8 @@ Tarjetas para que Valeria aprenda a reconocer letras, sílabas y palabras escrit
 | moto | [PDF A4](tarjetas/moto.pdf) |
 | pizza | [PDF A4](tarjetas/pizza.pdf) |
 | luna | [PDF A4](tarjetas/luna.pdf) |
+| paloma | [PDF A4](tarjetas/paloma.pdf) |
+| pollo | [PDF A4](tarjetas/pollo.pdf) |
 
 ## Diseño base
 
